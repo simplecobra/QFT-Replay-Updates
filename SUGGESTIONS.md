@@ -5,11 +5,13 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-11-29 — v3.06 test: replay freeze fix (economic calendar no longer blocks Next/Play, news cached per month in QFT_Sim\News, piled-up Next clicks run once, "slow step" watchdog in Experts log). Owner compiles + tests MT5 and MT4, sends Experts log if it still stops; then release 3.06.
+- 2026-11-29 — v3.06 test (2nd build: also busy-chart guard, slower auto refresh, QFT panel indicators not copied to all charts): replay freeze fix (economic calendar no longer blocks Next/Play, news cached per month in QFT_Sim\News, piled-up Next clicks run once, "slow step" watchdog in Experts log). Owner compiles + tests MT5 and MT4, sends Experts log if it still stops; then release 3.06.
 - 2026-11-08 — Optional: re-run QFT_UpdateBuilder / _MT4 with real release notes (now "Improvements and fixes") and upload only update.txt / update_mt4.txt.
 - 2026-11-08 — Update the simulator User Guide PDF (still v2.93, 31 pages) to v3.05: Smart Panel, Prop Firm, multi-symbol, MT4.
 
 ### EA/indicator
+- 2026-11-29 — QFT Market Structure & Liquidity: replay-friendly patch (no full recalculation when the chart only reloads, max one full update per 0.8 s, timer/relayout throttled). Needs the latest .mq5 (Desktop copy is 0 KB; project has v2.31).
+- 2026-11-29 — QFT TradingView Chart v1.56 (light mode for fast charts) built: owner compiles/tests with the simulator, then update the website download/page.
 - 2026-11-08 — Prev Bar faster: reuse the loaded day instead of reading the tick file again on every click.
 - 2026-11-08 — Speed: Next Bar takes 8–10 s; check the v3.06 "slow step" log lines, then optimize (heavy indicators on replay charts recalculate on every refresh).
 - 2026-11-08 — v3.06: SMT pair shortcut (e.g. XAUUSD -> DXY, EURUSD -> GBPUSD chosen automatically, broker symbol names checked).
