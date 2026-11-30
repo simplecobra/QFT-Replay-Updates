@@ -5,7 +5,8 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-11-30 — v3.06 (freeze fixes, Volume Profile removed): owner picks the replacement feature (options: built-in Smart Money levels/FVG that never hang, Trade Journal + auto screenshots + R stats, ICT key opening levels, Blind mode), then test and release 3.06 (notes, PRIVATE zip, update files, website, PDFs).
+- 2026-11-30 — v3.06 = freeze fixes + Smart Money Levels (Sessions window: swings HH/HL/LH/LL, BOS/CHoCH, open FVGs, swing size 3/5/10) + Blind Mode (New Simulation: random day, dates hidden; Presets tab to reveal). Owner compiles + tests MT5/MT4 (MT5 DLL: rename QFTSimUI_NEW.dll after closing MT5), then release 3.06.
+- 2026-11-30 — Smart Money phase 2 (after test): Equal Highs/Lows (liquidity), Order Blocks, premium/discount zone, colour choice.
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
 - 2026-11-29 — v3.06 test (2nd build: also busy-chart guard, slower auto refresh, QFT panel indicators not copied to all charts): replay freeze fix (economic calendar no longer blocks Next/Play, news cached per month in QFT_Sim\News, piled-up Next clicks run once, "slow step" watchdog in Experts log). Owner compiles + tests MT5 and MT4, sends Experts log if it still stops; then release 3.06.
 - 2026-11-08 — Optional: re-run QFT_UpdateBuilder / _MT4 with real release notes (now "Improvements and fixes") and upload only update.txt / update_mt4.txt.
