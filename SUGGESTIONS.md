@@ -5,7 +5,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-11-30 — v3.06 Volume Profile (built into the simulator, Sessions window): owner tests, then release 3.06 (notes, PRIVATE zip, update files, website, PDFs). Next: Fixed Range / Visible Range VP, developing POC.
+- 2026-11-30 — v3.06 (freeze fixes, Volume Profile removed): owner picks the replacement feature (options: built-in Smart Money levels/FVG that never hang, Trade Journal + auto screenshots + R stats, ICT key opening levels, Blind mode), then test and release 3.06 (notes, PRIVATE zip, update files, website, PDFs).
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
 - 2026-11-29 — v3.06 test (2nd build: also busy-chart guard, slower auto refresh, QFT panel indicators not copied to all charts): replay freeze fix (economic calendar no longer blocks Next/Play, news cached per month in QFT_Sim\News, piled-up Next clicks run once, "slow step" watchdog in Experts log). Owner compiles + tests MT5 and MT4, sends Experts log if it still stops; then release 3.06.
 - 2026-11-08 — Optional: re-run QFT_UpdateBuilder / _MT4 with real release notes (now "Improvements and fixes") and upload only update.txt / update_mt4.txt.
@@ -24,6 +24,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — SaaSHub profile: logo, demo video, and the badge on qaziforextips.com (listing approved and verified; staying free).
 
 ## Done / Skipped
+- skipped 2026-11-30 — Volume Profile inside the simulator (built, owner did not like it; code archived in D:\Claude Work\EAs\QFT Replay Simulator\source\_archive)
 
 - 2026-11-08 — done — Website v3.05: new MT5/MT4 zips, What's new (4 pairs at once), versions, FAQ, JSON-LD, title/meta, sitemap, IndexNow.
 - 2026-11-08 — done — v3.05 published on GitHub (MT5 + MT4), verified.
