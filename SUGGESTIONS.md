@@ -5,6 +5,8 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
+- 2026-11-30 — v3.06 Volume Profile (built into the simulator, Sessions window): owner tests, then release 3.06 (notes, PRIVATE zip, update files, website, PDFs). Next: Fixed Range / Visible Range VP, developing POC.
+- 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
 - 2026-11-29 — v3.06 test (2nd build: also busy-chart guard, slower auto refresh, QFT panel indicators not copied to all charts): replay freeze fix (economic calendar no longer blocks Next/Play, news cached per month in QFT_Sim\News, piled-up Next clicks run once, "slow step" watchdog in Experts log). Owner compiles + tests MT5 and MT4, sends Experts log if it still stops; then release 3.06.
 - 2026-11-08 — Optional: re-run QFT_UpdateBuilder / _MT4 with real release notes (now "Improvements and fixes") and upload only update.txt / update_mt4.txt.
 - 2026-11-08 — Update the simulator User Guide PDF (still v2.93, 31 pages) to v3.05: Smart Panel, Prop Firm, multi-symbol, MT4.
@@ -15,7 +17,6 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — Prev Bar faster: reuse the loaded day instead of reading the tick file again on every click.
 - 2026-11-08 — Speed: Next Bar takes 8–10 s; check the v3.06 "slow step" log lines, then optimize (heavy indicators on replay charts recalculate on every refresh).
 - 2026-11-08 — v3.06: SMT pair shortcut (e.g. XAUUSD -> DXY, EURUSD -> GBPUSD chosen automatically, broker symbol names checked).
-- Later — Volume Profile on replay charts.
 
 ### Website/SEO
 - 2026-11-08 — Owner: Search Console → URL Inspection → Request indexing for /simulator.html and /updates.html, and resubmit sitemap.xml (API can only read status; IndexNow already sent for Bing).
