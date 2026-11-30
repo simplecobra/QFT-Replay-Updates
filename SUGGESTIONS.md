@@ -6,6 +6,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 
 ### Simulator releases
 - 2026-11-30 — SMC / ICT window Phase 1 BUILT (option B): owner compiles + tests (MT5 DLL: QFTSimUI_NEW.dll after closing MT5). Phase 2 after test: Order Blocks, sweep markers, Premium/Discount + OTE, internal structure.
+- 2026-11-30 — SMC / ICT next ideas (owner to choose): A) Order Blocks + Breakers (score 1-5), Liquidity Sweep markers, Premium/Discount + OTE 62-79%, Strong/Weak High/Low; B) unique: auto-pause the replay when an ICT setup forms (killzone + sweep + CHoCH + FVG) so the student decides first, one-click presets (SMC / Silver Bullet / Clean); C) HTF candles / Power of 3, HTF bias panel, NWOG/NDOG, Inducement, IFVG + 50% CE line, colour per item.
 - 2026-11-30 — v3.06 = freeze fixes + Smart Money Levels (Sessions window: swings HH/HL/LH/LL, BOS/CHoCH, open FVGs, swing size 3/5/10) + Blind Mode (New Simulation: random day, dates hidden; Presets tab to reveal). Owner compiles + tests MT5/MT4 (MT5 DLL: rename QFTSimUI_NEW.dll after closing MT5), then release 3.06.
 - 2026-11-30 — Smart Money phase 2 (after test): Equal Highs/Lows (liquidity), Order Blocks, premium/discount zone, colour choice.
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
