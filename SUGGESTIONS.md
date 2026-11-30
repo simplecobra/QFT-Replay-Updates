@@ -5,6 +5,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
+- 2026-11-30 — SMC / ICT window (owner idea): "Templates" button -> "SMC / ICT" window with tabs (Sessions & Killzones, Structure, Liquidity & Zones, ICT Times & Levels); Templates moves to the old "Sessions" button. Phase 1 = existing items + PWH/PWL, Midnight/True Day Open, Silver Bullet windows, EQH/EQL; Phase 2 = Order Blocks, Premium/Discount + OTE, internal structure, sweeps. Waiting for owner OK.
 - 2026-11-30 — v3.06 = freeze fixes + Smart Money Levels (Sessions window: swings HH/HL/LH/LL, BOS/CHoCH, open FVGs, swing size 3/5/10) + Blind Mode (New Simulation: random day, dates hidden; Presets tab to reveal). Owner compiles + tests MT5/MT4 (MT5 DLL: rename QFTSimUI_NEW.dll after closing MT5), then release 3.06.
 - 2026-11-30 — Smart Money phase 2 (after test): Equal Highs/Lows (liquidity), Order Blocks, premium/discount zone, colour choice.
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
