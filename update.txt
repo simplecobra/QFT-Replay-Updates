@@ -1,9 +1,9 @@
 QFT-UPDATE 1
-version=3.05
-date=2026.11.08
-ea=QFT_Replay_Simulator_v3.05.ex5
-ea_sha=EF19DCC974C75578FB4EBE6DCE8ACDEDF3677517BE5E9D8023CDA5A6F223E78F
-dll=QFTSimUI_v3.05.dll
-dll_sha=EC26E25378302883BAB44CB259859BA66AC4CBAB58D598A68CA41501B8AABD22
-notes=Extra symbols: replay up to 3 more pairs at the same time (SMT, DXY, correlation)|Trade every pair from the panel|Download missing data with one click|Smoother Prev Bar|Clear message when DLL imports are off|New DLL 3.05
-sig=BC89D72C6C4EE1B1
+version=3.06
+date=2026.12.01
+ea=QFT_Replay_Simulator_v3.06.ex5
+ea_sha=6994D27056E186068217EEA4D37F2EF5D7AF6FE3B0DCEBF4972B4589B3DEB46C
+dll=QFTSimUI_v3.06.dll
+dll_sha=04C7DEC003D63286791209574A206421FAC2D9E65F110C438A64E0F0F2682B3E
+notes=Replay freezes fixed|NEW SMC / ICT window: structure, OB, FVG, liquidity, killzones|ICT setups with auto-pause|Blind mode
+sig=5408C545C7E565AE
