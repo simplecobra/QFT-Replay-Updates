@@ -5,7 +5,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-12-01 — Post the 3.06 FB group post + first comment and the WhatsApp message (draft: D:\Claude Work\Social Posts\2026-12-01_simulator_3.06_smc_post.md), Post/Skip by owner.
+- 2026-12-01 — Send the 3.06 WhatsApp message (draft in D:\Claude Work\Social Posts\2026-12-01_simulator_3.06_smc_post.md); owner to say where (broadcast / group / status).
 - 2026-12-01 — SMC / ICT group C (later): HTF candles / PO3, SMT pair markers, own colours per element.
 - 2026-12-01 — Update the Features PDF and User Guide PDF to 3.06 (SMC / ICT window section).
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
@@ -23,6 +23,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — SaaSHub profile: logo, demo video, and the badge on qaziforextips.com (listing approved and verified; staying free).
 
 ## Done / Skipped
+- 2026-12-01 — done — 3.06 FB group post + first comment live: https://www.facebook.com/groups/qaziforextips/posts/1857118455623670/
 - 2026-12-01 — done — v3.06 released (MT5 + MT4): DLL hint fix, MT4 compiled, UpdateBuilder MT5 + MT4 (1), signed manifests pushed, What's New 3.06 PDF, PRIVATE zip.
 - 2026-12-01 — done — Website 3.06: student zips (no source), simulator.html What's new + 2 screenshots, new post smc-ict-replay-simulator.html, updates/index/llms/sitemap, IndexNow, Google indexing requested.
 - 2026-12-01 — done — SMC / ICT window phases 1 + 2 tested by owner and shipped in 3.06.
