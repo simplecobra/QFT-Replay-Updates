@@ -6,7 +6,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 
 ### Simulator releases
 - 2026-12-08 — v3.07 crypto (Binance) BUILT + tested on FP Markets MT5 (BTC/ETH download, ETH replay on a Saturday, P/L correct): owner tests, then release 3.07 (UpdateBuilder MT5 + MT4 with DLL 3.07), website/What's New, posts.
-- 2026-12-08 — Crypto later: MT4 version, more coins / own coin name, faster download (10 workers or Binance monthly files), Bybit/OKX backup source.
+- 2026-12-08 — Crypto later: MT4 version, typing any Binance coin, Binance monthly files for even faster first download, Bybit/OKX backup source.
 - 2026-12-08 — Fix port.py (D drive copy is older than the 3.06 one; 2 patches fail) so MT4 can be generated again from the mq5.
 - 2026-12-01 — Send the 3.06 WhatsApp message (draft in D:\Claude Work\Social Posts\2026-12-01_simulator_3.06_smc_post.md); owner to say where (broadcast / group / status).
 - 2026-12-01 — SMC / ICT group C (later): HTF candles / PO3, SMT pair markers, own colours per element.
@@ -26,6 +26,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — SaaSHub profile: logo, demo video, and the badge on qaziforextips.com (listing approved and verified; staying free).
 
 ## Done / Skipped
+- 2026-12-08 — done — 3.07: 30 coins (tick size from Binance), gzip download (~1 year in 2:40), Forex / Crypto separate parts in all symbol lists, BNB "replay not moving" (Next Bar crash) fixed.
 - 2026-12-01 — done — 3.06 FB group post + first comment live: https://www.facebook.com/groups/qaziforextips/posts/1857118455623670/
 - 2026-12-01 — done — v3.06 released (MT5 + MT4): DLL hint fix, MT4 compiled, UpdateBuilder MT5 + MT4 (1), signed manifests pushed, What's New 3.06 PDF, PRIVATE zip.
 - 2026-12-01 — done — Website 3.06: student zips (no source), simulator.html What's new + 2 screenshots, new post smc-ict-replay-simulator.html, updates/index/llms/sitemap, IndexNow, Google indexing requested.
