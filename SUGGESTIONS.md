@@ -5,11 +5,12 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-12-08 — v3.07 BUILT + tested on FP Markets MT5 (393 crypto pairs, search inside the pair lists, cheap-coin lot size): owner tests (typing in the Symbol list, a few new coins), then release 3.07 (UpdateBuilder MT5 + MT4 with DLL 3.07), website/What's New, posts.
+- 2026-12-08 — Send the 3.07 WhatsApp message (text in D:\Claude Work\Social Posts\2026-12-08_simulator_3.07_crypto_post.md); owner sends it himself.
+- 2026-12-08 — TikTok photo post for 3.07 not done (TikTok web photo posts are unreliable); also Telegram / Bluesky / Google Business accounts still not created.
+- 2026-12-08 — Update the Features PDF and User Guide PDF to 3.07 (crypto replay + search in lists); the 3.07 What's New PDF is done.
 - 2026-12-08 — Later idea: Binance tokenized stocks (NVDA, TSLA, QQQ ... 24/7, about 120 pairs) were left out of the crypto list on purpose (short history); add as a separate "Stocks 24/7" part if owner wants.
 - 2026-12-08 — Crypto later: MT4 version, typing any Binance coin, Binance monthly files for even faster first download, Bybit/OKX backup source.
 - 2026-12-08 — Fix port.py (D drive copy is older than the 3.06 one; 2 patches fail) so MT4 can be generated again from the mq5.
-- 2026-12-01 — Send the 3.06 WhatsApp message (draft in D:\Claude Work\Social Posts\2026-12-01_simulator_3.06_smc_post.md); owner to say where (broadcast / group / status).
 - 2026-12-01 — SMC / ICT group C (later): HTF candles / PO3, SMT pair markers, own colours per element.
 - 2026-12-01 — Update the Features PDF and User Guide PDF to 3.06 (SMC / ICT window section).
 - 2026-11-30 — QFT TradingView Chart still hangs replay charts (v1.59 log: chart change 300 s) - continue fixing.
@@ -27,6 +28,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — SaaSHub profile: logo, demo video, and the badge on qaziforextips.com (listing approved and verified; staying free).
 
 ## Done / Skipped
+- 2026-12-08 — done — v3.07 released (MT5 + MT4): signed manifests pushed (c8c0d9b), What's New 3.07 PDF, PRIVATE zip; website post crypto-replay-simulator-mt5.html + simulator page + downloads, IndexNow + Google indexing; infographic posted on FB page, FB group, Instagram, Threads, X, LinkedIn, Pinterest, YouTube community (links in first comment).
 - 2026-12-08 — done — 3.07: search inside the Symbol lists (Data Center, New Simulation, extra pairs) instead of separate boxes; all 393 trading Binance USDT coins (stablecoins, fiat, stock tokens left out; TON halted on Binance, removed); coins under 10 USD get a bigger lot (PEPE 1 lot = 10 000 000).
 - 2026-12-08 — done — 3.07: 30 coins (tick size from Binance), gzip download (~1 year in 2:40), Forex / Crypto separate parts in all symbol lists, BNB "replay not moving" (Next Bar crash) fixed.
 - 2026-12-01 — done — 3.06 FB group post + first comment live: https://www.facebook.com/groups/qaziforextips/posts/1857118455623670/
