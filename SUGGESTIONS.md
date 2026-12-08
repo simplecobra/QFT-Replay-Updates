@@ -5,7 +5,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-12-08 — v3.07 BUILT + tested on FP Markets MT5 (392 crypto pairs, search inside the pair lists, cheap-coin lot size): owner tests (typing in the Symbol list, a few new coins), then release 3.07 (UpdateBuilder MT5 + MT4 with DLL 3.07), website/What's New, posts.
+- 2026-12-08 — v3.07 BUILT + tested on FP Markets MT5 (393 crypto pairs, search inside the pair lists, cheap-coin lot size): owner tests (typing in the Symbol list, a few new coins), then release 3.07 (UpdateBuilder MT5 + MT4 with DLL 3.07), website/What's New, posts.
 - 2026-12-08 — Later idea: Binance tokenized stocks (NVDA, TSLA, QQQ ... 24/7, about 120 pairs) were left out of the crypto list on purpose (short history); add as a separate "Stocks 24/7" part if owner wants.
 - 2026-12-08 — Crypto later: MT4 version, typing any Binance coin, Binance monthly files for even faster first download, Bybit/OKX backup source.
 - 2026-12-08 — Fix port.py (D drive copy is older than the 3.06 one; 2 patches fail) so MT4 can be generated again from the mq5.
@@ -27,7 +27,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 - 2026-11-08 — SaaSHub profile: logo, demo video, and the badge on qaziforextips.com (listing approved and verified; staying free).
 
 ## Done / Skipped
-- 2026-12-08 — done — 3.07: search inside the Symbol lists (Data Center, New Simulation, extra pairs) instead of separate boxes; all 392 trading Binance USDT coins (stablecoins, fiat, stock tokens left out; TON halted on Binance, removed); coins under 10 USD get a bigger lot (PEPE 1 lot = 10 000 000).
+- 2026-12-08 — done — 3.07: search inside the Symbol lists (Data Center, New Simulation, extra pairs) instead of separate boxes; all 393 trading Binance USDT coins (stablecoins, fiat, stock tokens left out; TON halted on Binance, removed); coins under 10 USD get a bigger lot (PEPE 1 lot = 10 000 000).
 - 2026-12-08 — done — 3.07: 30 coins (tick size from Binance), gzip download (~1 year in 2:40), Forex / Crypto separate parts in all symbol lists, BNB "replay not moving" (Next Bar crash) fixed.
 - 2026-12-01 — done — 3.06 FB group post + first comment live: https://www.facebook.com/groups/qaziforextips/posts/1857118455623670/
 - 2026-12-01 — done — v3.06 released (MT5 + MT4): DLL hint fix, MT4 compiled, UpdateBuilder MT5 + MT4 (1), signed manifests pushed, What's New 3.06 PDF, PRIVATE zip.
