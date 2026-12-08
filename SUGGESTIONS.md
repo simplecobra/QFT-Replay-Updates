@@ -5,7 +5,9 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
-- 2026-12-08 — Crypto pairs in the replay even if the broker has none (owner idea): Data Center "Crypto" source downloads Binance public M1 candles (free, back to 2017; DLL WinINet, so no WebRequest URL setup) into the same day files; replay symbol made with crypto specs (24/7, weekends). Phase 1 MT5 + ~10 top coins, then MT4. Waiting for owner's decision on the options.
+- 2026-12-08 — v3.07 crypto (Binance) BUILT + tested on FP Markets MT5 (BTC/ETH download, ETH replay on a Saturday, P/L correct): owner tests, then release 3.07 (UpdateBuilder MT5 + MT4 with DLL 3.07), website/What's New, posts.
+- 2026-12-08 — Crypto later: MT4 version, more coins / own coin name, faster download (10 workers or Binance monthly files), Bybit/OKX backup source.
+- 2026-12-08 — Fix port.py (D drive copy is older than the 3.06 one; 2 patches fail) so MT4 can be generated again from the mq5.
 - 2026-12-01 — Send the 3.06 WhatsApp message (draft in D:\Claude Work\Social Posts\2026-12-01_simulator_3.06_smc_post.md); owner to say where (broadcast / group / status).
 - 2026-12-01 — SMC / ICT group C (later): HTF candles / PO3, SMT pair markers, own colours per element.
 - 2026-12-01 — Update the Features PDF and User Guide PDF to 3.06 (SMC / ICT window section).
