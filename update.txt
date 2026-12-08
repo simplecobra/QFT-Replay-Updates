@@ -1,9 +1,9 @@
 QFT-UPDATE 1
-version=3.06
-date=2026.12.01
-ea=QFT_Replay_Simulator_v3.06.ex5
-ea_sha=6994D27056E186068217EEA4D37F2EF5D7AF6FE3B0DCEBF4972B4589B3DEB46C
-dll=QFTSimUI_v3.06.dll
-dll_sha=04C7DEC003D63286791209574A206421FAC2D9E65F110C438A64E0F0F2682B3E
-notes=Replay freezes fixed|NEW SMC / ICT window: structure, OB, FVG, liquidity, killzones|ICT setups with auto-pause|Blind mode
-sig=5408C545C7E565AE
+version=3.07
+date=2026.12.08
+ea=QFT_Replay_Simulator_v3.07.ex5
+ea_sha=49133C4C051BC06FB391BE0337112225A27639F9765E67B328F7A2E567166F48
+dll=QFTSimUI_v3.07.dll
+dll_sha=087F279239E716061DCA913FF75788FA4D02DA49DE471832D10DAD0C2604BA6E
+notes=Crypto replay: 390+ Binance coins, 24/7|Search pairs by typing in the list|Forex and crypto lists apart|Faster crypto download
+sig=D0F249E0D3BC48B2
