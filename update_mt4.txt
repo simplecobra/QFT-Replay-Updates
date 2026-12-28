@@ -1,9 +1,9 @@
 QFT-UPDATE 1
-version=3.07
-date=2026.12.08
-ea=QFT_Replay_Simulator_MT4_v3.07.ex4
-ea_sha=7FE7AFAD654FB8F235C1BBB16BC6A5E8ADDC4A8AA3B105F78A50C2F8065AD328
-dll=QFTSimUI_MT4_v3.07.dll
+version=3.08
+date=2026.12.28
+ea=QFT_Replay_Simulator_MT4_v3.08.ex4
+ea_sha=5299292782541022C40D81C9D77F0ADB08499EB52F6A3D37C1760E0AB1DBBF91
+dll=QFTSimUI_MT4_v3.08.dll
 dll_sha=F5C817949C336047FE04B38922F2F532E9924D10507125A63D86BC74A2870B20
-notes=Search pairs by typing in the symbol list|Next Bar crash fixed|Faster symbol lists
-sig=79B8DCD0AC4B8C13
+notes=Speed update: no freeze after trades|Drawing sync works on every chart|Faster with heavy indicators
+sig=81CEC371A2A524E8
