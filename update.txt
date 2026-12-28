@@ -1,9 +1,9 @@
 QFT-UPDATE 1
-version=3.07
-date=2026.12.08
-ea=QFT_Replay_Simulator_v3.07.ex5
-ea_sha=49133C4C051BC06FB391BE0337112225A27639F9765E67B328F7A2E567166F48
-dll=QFTSimUI_v3.07.dll
+version=3.08
+date=2026.12.28
+ea=QFT_Replay_Simulator_v3.08.ex5
+ea_sha=2E39C5F4929B45B9DE79E7941D63D209103BDEC9C762AC6E43AD55F56D474689
+dll=QFTSimUI_v3.08.dll
 dll_sha=087F279239E716061DCA913FF75788FA4D02DA49DE471832D10DAD0C2604BA6E
-notes=Crypto replay: 390+ Binance coins, 24/7|Search pairs by typing in the list|Forex and crypto lists apart|Faster crypto download
-sig=D0F249E0D3BC48B2
+notes=Speed update: no freeze after trades|Drawing sync works on every chart|Faster with heavy indicators
+sig=C46C85115FEDE90F
