@@ -5,6 +5,7 @@ Every suggestion Claude gives the owner is recorded here so nothing gets forgott
 ## Pending
 
 ### Simulator releases
+- 2026-12-28 — v3.08 speed fix (hang after 1-2 trades + drawing sync on busy charts): MT5 ex5 compiled; MT4 needs F7 in MetaEditor; owner tests on a heavy-indicator chart with trailing stop, then release (UpdateBuilder MT5+MT4, signed manifests).
 - 2026-12-08 — Send the 3.07 WhatsApp message (text in D:\Claude Work\Social Posts\2026-12-08_simulator_3.07_crypto_post.md); owner sends it himself.
 - 2026-12-08 — TikTok photo post for 3.07 not done (TikTok web photo posts are unreliable); also Telegram / Bluesky / Google Business accounts still not created.
 - 2026-12-08 — Update the Features PDF and User Guide PDF to 3.07 (crypto replay + search in lists); the 3.07 What's New PDF is done.
